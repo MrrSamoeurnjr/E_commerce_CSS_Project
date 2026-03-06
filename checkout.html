@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout - ModernShop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">ModernShop</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <!-- Checkout Section -->
+    <section class="checkout-container">
+
+        <h1>Checkout</h1>
+
+        <div class="checkout-form-container">
+
+            <!-- Billing & Shipping Form -->
+            <form class="checkout-form">
+
+                <h2>Billing Information</h2>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe" required>
+
+                <label>Email</label>
+                <input type="email" placeholder="john@example.com" required>
+
+                <label>Phone</label>
+                <input type="tel" placeholder="012345678" required>
+
+                <label>Address</label>
+                <input type="text" placeholder="123 Main Street, City" required>
+
+                <label>City</label>
+                <input type="text" placeholder="Phnom Penh" required>
+
+                <label>Postal Code</label>
+                <input type="text" placeholder="12000" required>
+
+                <h2>Payment Method</h2>
+
+                <select>
+                    <option value="cod">Cash on Delivery</option>
+                    <option value="card">Credit / Debit Card</option>
+                </select>
+
+                <a href="order-success.html" class="btn">Place Order</a>
+
+            </form>
+
+            <!-- Order Summary -->
+            <div class="checkout-summary">
+                <h2>Order Summary</h2>
+                <p>Classic Watch × 1 — $89.99</p>
+                <p>Leather Bag × 1 — $59.99</p>
+                <hr>
+                <p>Subtotal: <strong>$149.98</strong></p>
+                <p>Shipping: <strong>$10.00</strong></p>
+                <p class="grand-total">Total: <strong>$159.98</strong></p>
+            </div>
+
+        </div>
+
+    </section>
+
+         <!-- <p>© 2026 ModernShop. All rights reserved.</p> -->
+             <footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-section">
+            <h3>ModernShop</h3>
+            <p>
+                Your one-stop shop for modern fashion and quality products.
+                We bring the best items at the best prices.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>Email: support@modernshop.com</p>
+            <p>Phone: +855 12 345 678</p>
+
+            <div class="social-icons">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 ModernShop. All rights reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
