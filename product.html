@@ -3,43 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Product Detail</title>
+
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <header>
-        <div class="logo">MordernShop</div>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="products.html">Products</a>
-            <a href="cart.html">Cart</a>
-            <a href="checkout.html">Checkout</a>
-        </nav>
-    </header>
-    <section class="product-detail">
-        <div class="product-image">
-            <img src="https://cdn.shopify.com/s/files/1/2303/2711/files/2_e822dae0-14df-4cb8-b145-ea4dc0966b34.jpg?v=1617059123" alt="Product">
-        </div>
-        <div class="product-info">
-            <h1>Classic Watch</h1>
-            <p class="detail-price">$89.99</p>
-            <p class="description" >
-                   This classic watch features a premium leather strap and 
-                stainless steel case. Designed for both casual and formal 
-                occasions, it combines elegance and durability.
-            </p>
 
-            <div class="quantity">
-                <label>Quantity:</label>
-                <input type="number" value="1" min="1">
-            </div>
+<!-- HEADER -->
+<header>
+    <a href="login.html" id="loginLink">Login</a>
+    <span id="userInfo" style="display:none;"></span>
+    <button onclick="logout()" id="logoutBtn" style="display:none;" class="btn-small">Logout</button>
 
-            <a href="cart.html" class="btn">Add to Cart</a>
-        </div>
-    </section>
-             <!-- <p>© 2026 ModernShop. All rights reserved.</p> -->
-             <footer class="footer">
+    <button id="darkModeToggle" class="btn-small">🌙 Dark</button>
+
+    <!-- <a href="cart.html">Cart (<span id="cart-count">0</span>)</a> -->
+
+    <div class="logo">ModernShop</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <!-- <a href="cart.html">Cart <span id="cart-count">0</span></a> -->
+         <a href="cart.html" class="cart-link">
+    🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+</a>
+        <a href="orders.html">My Orders</a>
+        <a href="checkout.html">Checkout</a>
+    </nav>
+</header>
+
+<!-- PRODUCT DETAIL -->
+<section class="product-detail" id="product-detail">
+    <p>Loading product...</p>
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="featured">
+    <h2 class="section-title">Related Products</h2>
+
+    <div class="product_grid" id="related-products">
+        <p>Loading related products...</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
 
     <div class="footer-container">
 
@@ -83,5 +94,8 @@
     </div>
 
 </footer>
+
+<script src="js/script.js"></script>
+
 </body>
 </html>

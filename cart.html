@@ -10,11 +10,20 @@
 
     <!-- Navbar -->
     <header>
+        <a href="login.html" id="loginLink">Login</a>
+        <span id="userInfo" style="display:none;"></span>
+        <button onclick="logout()" id="logoutBtn" style="display:none;" class="btn-small">Logout</button>
+        <button id="darkModeToggle" class="btn-small">🌙 Dark</button>
+        <!-- <a href="cart.html">Cart (<span id="cart-count">0</span>)</a> -->
         <div class="logo">ModernShop</div>
         <nav>
             <a href="index.html">Home</a>
             <a href="products.html">Products</a>
-            <a href="cart.html">Cart</a>
+            <!-- <a href="cart.html">Cart <span id="cart-count">0</span></a> -->
+             <a href="cart.html" class="cart-link">
+            🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+            </a>
+            <a href="orders.html">My Orders</a>
             <a href="checkout.html">Checkout</a>
         </nav>
     </header>
@@ -33,27 +42,8 @@
                     <th>Total</th>
                 </tr>
             </thead>
-            <tbody>
-                <tr>
-                    <td class="product-info-cell">
-                        <img src="https://www.boderry.com/cdn/shop/products/011.png?v=1676292537&width=1000" alt="">
-                        <span>Classic Watch</span>
-                    </td>
-                    <td>$89.99</td>
-                    <td><input type="number" value="1" min="1"></td>
-                    <td>$89.99</td>
-                </tr>
-
-                <tr>
-                    <td class="product-info-cell">
-                        <img src="https://i.ytimg.com/vi/W6bVhPQqrnw/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAt_MFlqlvvlrl4S4ZpRdNdekyJTw" alt="">
-                        <span>Leather Bag</span>
-                    </td>
-                    <td>$59.99</td>
-                    <td><input type="number" value="1" min="1"></td>
-                    <td>$59.99</td>
-                </tr>
-            </tbody>
+          <tbody id="cart-items">
+          </tbody>
         </table>
 
         <!-- Cart Summary -->
@@ -113,6 +103,11 @@
 
 </footer>
     
-
+<script src="js/script.js"></script>
+<!-- <div class="floating-cart" onclick="goToCart()">
+    🛒
+    <span id="floating-cart-count">0</span>
+</div>
+<div id="toast" class="toast"></div> -->
 </body>
 </html>

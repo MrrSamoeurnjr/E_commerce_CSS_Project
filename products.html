@@ -9,11 +9,20 @@
 </head>
 <body>
     <header>
+        <a href="login.html" id="loginLink">Login</a>
+<span id="userInfo" style="display:none;"></span>
+<button onclick="logout()" id="logoutBtn" style="display:none;" class="btn-small">Logout</button>
+        <button id="darkModeToggle" class="btn-small">🌙 Dark</button>
+        <!-- <a href="cart.html">Cart (<span id="cart-count">0</span>)</a> -->
         <div class="logo">ModernShop</div>
         <nav>
             <a href="index.html">Home</a>
             <a href="products.html">Products</a>
-            <a href="cart.html">Cart</a>
+            <!-- <a href="cart.html">Cart <span id="cart-count">0</span></a> -->
+             <a href="cart.html" class="cart-link">
+    🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+</a>
+            <a href="orders.html">My Orders</a>
             <a href="checkout.html">Checkout</a>
         </nav>
     </header>
@@ -21,50 +30,31 @@
         <h1>Our Product</h1>
         <p>Explore our latest collection</p>
     </section>
-    <section class="products-container">
-        <div class="product-card">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXKxc-gVI_y73Mg4IkTJ8dTgs8t_shwDNgqQ&s" alt="">
-            <h3>Classic Watch</h3>
-            <p class="price">$89.99</p>
-            <a href="product.html" class="btn-small">View Details</a>
-        </div>
-        <div class="product-card">
-            <img src="https://therealleathercompany.com/cdn/shop/files/mens-leather-messenger-satchel-bag-briefcase-laptop-bag-brown-full-grain-buffalo-leather.jpg?v=1739794070&width=533" alt="">
-            <h3>Leather Bag</h3>
-            <p class="price">$89.99</p>
-            <a href="product.html" class="btn-small">View Details</a>
-        </div>
-        <div class="product-card">
-            <img src="https://cdn.shopify.com/s/files/1/0862/7834/0912/files/100247776_FLT_eCom.jpg?v=1767970443&width=500" alt="">
-            <h3>Running Shoes</h3>
-            <p class="price">$89.99</p>
-            <a href="product.html" class="btn-small">View Details</a>
-        </div>
-        <div class="product-card">
-            <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/425.png?v=1645772065&width=400" alt="">
-            <h3>Wireless Headphones</h3>
-            <p class="price">$89.99</p>
-            <a href="product.html" class="btn-small">View Details</a>
-        </div>
-        <div class="product-card">
-            <img src="https://heimplanet.com/cdn/shop/products/Artikelbild_Minimal_Daypack_FG_003_1024x1024.jpg" alt="">
-            <h3>Minimalist Backpack</h3>
-            <p class="price">$89.99</p>
-            <a href="product.html" class="btn-small">View Details</a>
-        </div>
-        <div class="product-card">
-            <img src="https://hips.hearstapps.com/hmg-prod/images/index-smart-glasses-65de3fc66815d.jpg?crop=0.888888888888889xw:1xh;center,top&resize=1200:*" alt="">
-            <h3>Smart Glasses</h3>
-            <p class="price">$89.99</p>
-            <a href="product.html" class="btn-small">View Details</a>
-        </div>
-    </section>
-             <!-- <p>© 2026 ModernShop. All rights reserved.</p> -->
+    <div class="filter-bar">
+   <div class="filter-bar">
+
+    <input type="text" id="searchInput" placeholder="Search products...">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+    </select>
+ <select id="sortPrice">
+        <option value="default">Sort by</option>
+        <option value="low">Price: Low → High</option>
+        <option value="high">Price: High → Low</option>
+    </select>
+</div>
+</div>
+
+<section class="products-container" id="products-container">
+    <div class="skeleton"></div>
+    <div class="skeleton"></div>
+    <div class="skeleton"></div>
+</section>
+<button id="loadMoreBtn" class="btn">Load More</button>
              <footer class="footer">
 
     <div class="footer-container">
-
-        <!-- About -->
         <div class="footer-section">
             <h3>ModernShop</h3>
             <p>
@@ -72,8 +62,6 @@
                 We bring the best items at the best prices.
             </p>
         </div>
-
-        <!-- Quick Links -->
         <div class="footer-section">
             <h3>Quick Links</h3>
             <ul>
@@ -83,8 +71,6 @@
                 <li><a href="checkout.html">Checkout</a></li>
             </ul>
         </div>
-
-        <!-- Contact -->
         <div class="footer-section">
             <h3>Contact Us</h3>
             <p>Email: support@modernshop.com</p>
@@ -104,5 +90,6 @@
     </div>
 
 </footer>
+<script src="js/script.js"></script>
 </body>
 </html>

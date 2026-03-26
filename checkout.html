@@ -10,11 +10,20 @@
 
     <!-- Navbar -->
     <header>
+        <a href="login.html" id="loginLink">Login</a>
+        <span id="userInfo" style="display:none;"></span>
+        <button onclick="logout()" id="logoutBtn" style="display:none;" class="btn-small">Logout</button>
+        <button id="darkModeToggle" class="btn-small">🌙 Dark</button>
+        <!-- <a href="cart.html">Cart (<span id="cart-count">0</span>)</a> -->
         <div class="logo">ModernShop</div>
         <nav>
             <a href="index.html">Home</a>
             <a href="products.html">Products</a>
-            <a href="cart.html">Cart</a>
+            <!-- <a href="cart.html">Cart <span id="cart-count">0</span></a> -->
+             <a href="cart.html" class="cart-link">
+    🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+</a>
+            <a href="orders.html">My Orders</a>
         </nav>
     </header>
 
@@ -55,20 +64,11 @@
                     <option value="card">Credit / Debit Card</option>
                 </select>
 
-                <a href="order-success.html" class="btn">Place Order</a>
+                <!-- <a href="order_success.html" class="btn">Place Order</a> -->
+                 <button type="submit" class="btn">Place Order</button>
 
             </form>
-
-            <!-- Order Summary -->
-            <div class="checkout-summary">
-                <h2>Order Summary</h2>
-                <p>Classic Watch × 1 — $89.99</p>
-                <p>Leather Bag × 1 — $59.99</p>
-                <hr>
-                <p>Subtotal: <strong>$149.98</strong></p>
-                <p>Shipping: <strong>$10.00</strong></p>
-                <p class="grand-total">Total: <strong>$159.98</strong></p>
-            </div>
+            <div class="checkout-summary" id="checkout-summary"></div>
 
         </div>
 
@@ -119,6 +119,6 @@
     </div>
 
 </footer>
-
+<script src="js/script.js"></script>
 </body>
 </html>

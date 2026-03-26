@@ -11,13 +11,22 @@
 
 <body>
     <header>
+        <a href="login.html" id="loginLink">Login</a>
+        <span id="userInfo" style="display:none;"></span>
+        <button onclick="logout()" id="logoutBtn" style="display:none;" class="btn-small">Logout</button>
+        <button id="darkModeToggle" class="btn-small">🌙 Dark</button>
+        <!-- <a href="cart.html">Cart (<span id="cart-count">0</span>)</a> -->
         <div class="logo">
             ModernShop
         </div>
         <nav>
             <a href="index.html">Home</a>
             <a href="products.html">Product</a>
-            <a href="cart.html">Cart</a>
+            <!-- <a href="cart.html">Cart <span id="cart-count">0</span></a> -->
+             <a href="cart.html" class="cart-link">
+    🛒 Cart <span id="cart-count" class="cart-badge">0</span>
+</a>
+            <a href="orders.html">My Orders</a>
             <a href="checkout.html">Checkout</a>
         </nav>
     </header>
@@ -69,28 +78,11 @@
     </section>
     <section class="featured">
         <h2 class="section-title">featured Products</h2>
-        <div class="product_grid">
-            <div class="card">
-                <img src="https://images.pexels.com/photos/90946/pexels-photo-90946.jpeg" alt="">
-                <h3>Product 1</h3>
-                <p>$29.99</p>
-                <a href="product.html" class="btn-small">View</a>
-            </div>
-            <div class="card">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgSaeeuATs2HHkPixz7joKH-Y3OFQozZa6Yg&s"
-                    alt="">
-                <h3>Product 2</h3>
-                <p>$39.99</p>
-                <a href="product.html" class="btn-small">View</a>
-            </div>
-            <div class="card">
-                <img src="https://images.pexels.com/photos/8178548/pexels-photo-8178548.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
-                    alt="">
-                <h3>Product 3</h3>
-                <p>$49.99</p>
-                <a href="product.html" class="btn-small">View</a>
-            </div>
-        </div>
+       <div class="product_grid" id="featured-products">
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+      </div>
     </section>
 
     <!-- <p>© 2026 ModernShop. All rights reserved.</p> -->
@@ -138,7 +130,6 @@
         </div>
 
     </footer>
-
+<script src="js/script.js"></script>
 </body>
-
 </html>
